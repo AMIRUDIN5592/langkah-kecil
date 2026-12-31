@@ -6,7 +6,7 @@ import {
   ActivityIndicator, ImageBackground, Pressable, ScrollView, StyleSheet, Text,
   TextInput, View, type TextInputProps, type ViewStyle,
 } from 'react-native';
-import { SafeAreaView } from 'react-native-safe-area-context';
+import { SafeAreaView, useSafeAreaInsets } from 'react-native-safe-area-context';
 
 import { readingPercent, type Material } from '../documents';
 import { useStore } from '../store';
@@ -95,10 +95,12 @@ export function Header({ detail, right }: { detail?: string; right?: React.React
 }
 
 export function PageView({ children, detail, right }: PropsWithChildren<{ detail?: string; right?: React.ReactNode }>) {
+  const insets = useSafeAreaInsets();
   return (
     <SafeAreaView style={styles.page} edges={detail ? ['top', 'bottom', 'left', 'right'] : ['top', 'left', 'right']}>
       <Header detail={detail} right={right} />
-      <ScrollView keyboardShouldPersistTaps="handled" contentContainerStyle={styles.content}>
+      <ScrollView keyboardShouldPersistTaps="handled"
+        contentContainerStyle={[styles.content, !detail && { paddingBottom: Math.max(insets.bottom, 12) + 96 }]}>
         {children}
       </ScrollView>
     </SafeAreaView>
