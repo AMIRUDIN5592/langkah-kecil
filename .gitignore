@@ -47,3 +47,8 @@ yarn-error.*
 *.p12
 *.keystore
 src/generated/
+
+# Built release binaries
+*.apk
+*.aab
+/releases/
