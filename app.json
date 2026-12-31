@@ -1,0 +1,28 @@
+{
+  "expo": {
+    "name": "Langkah Kecil",
+    "slug": "langkah-kecil",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "id.langkahkecil.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#17372B",
+        "foregroundImage": "./assets/android-icon-foreground.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "package": "id.langkahkecil.app"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-font",
+      "expo-secure-store"
+    ],
+    "scheme": "langkahkecil"
+  }
+}

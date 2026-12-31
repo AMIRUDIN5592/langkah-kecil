@@ -1,0 +1,59 @@
+{
+  "name": "langkah-kecil",
+  "version": "1.0.0",
+  "main": "expo-router/entry",
+  "dependencies": {
+    "@expo-google-fonts/dm-sans": "^0.4.2",
+    "@expo-google-fonts/instrument-serif": "^0.4.1",
+    "@expo/vector-icons": "^15.0.2",
+    "@react-native-async-storage/async-storage": "2.2.0",
+    "expo": "~58.1.5",
+    "expo-clipboard": "~58.0.4",
+    "expo-constants": "~58.0.16",
+    "expo-document-picker": "~58.0.5",
+    "expo-file-system": "~58.0.18",
+    "expo-font": "~58.0.12",
+    "expo-linear-gradient": "~58.0.4",
+    "expo-linking": "~58.0.18",
+    "expo-router": "~58.1.2",
+    "expo-secure-store": "~58.0.4",
+    "expo-status-bar": "~58.0.6",
+    "fflate": "^0.8.4",
+    "franc-min": "^6.2.0",
+    "pdfjs-dist": "6.5.438",
+    "react": "19.3.0",
+    "react-native": "0.88.2",
+    "react-native-safe-area-context": "~5.11.1",
+    "react-native-screens": "~4.31.0",
+    "react-native-webview": "14.0.1",
+    "saxes": "^6.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "~19.3.0",
+    "esbuild": "^0.28.2",
+    "eslint": "^9.39.5",
+    "eslint-config-expo": "~58.0.4",
+    "react-dom": "19.3.0",
+    "typescript": "~6.0.3",
+    "@types/node": "^24"
+  },
+  "scripts": {
+    "postinstall": "node scripts/build-pdf.mjs",
+    "start": "node node_modules/expo/bin/cli start",
+    "ios": "node node_modules/expo/bin/cli start --ios",
+    "android": "node node_modules/expo/bin/cli start --android",
+    "typecheck": "node node_modules/typescript/bin/tsc --noEmit",
+    "lint": "node node_modules/eslint/bin/eslint.js src scripts tests",
+    "test": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --experimental-strip-types --test tests/*.test.*",
+    "build:pdf": "node scripts/build-pdf.mjs"
+  },
+  "private": true,
+  "engines": {
+    "node": ">=24"
+  },
+  "overrides": {
+    "@expo/fingerprint": {
+      "minimatch": "11.0.31"
+    }
+  }
+}
