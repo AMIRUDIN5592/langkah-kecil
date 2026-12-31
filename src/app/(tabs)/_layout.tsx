@@ -28,10 +28,12 @@ export default function TabsLayout() {
         sceneStyle: { backgroundColor: colors.paper },
         tabBarStyle: {
           position: 'absolute',
+          start: 16,
+          end: 16,
           left: 16,
           right: 16,
           bottom: bottomOffset,
-          height: 66,
+          height: 68,
           paddingTop: 6,
           paddingBottom: 6,
           paddingHorizontal: 8,
@@ -47,6 +49,7 @@ export default function TabsLayout() {
           shadowRadius: 16,
           shadowOffset: { width: 0, height: 6 },
         },
+        tabBarIconStyle: { width: 52, height: 30 },
         tabBarItemStyle: { borderRadius: 18 },
         tabBarLabelStyle: { fontFamily: font.bold, fontSize: 11, marginTop: 1 },
       }}>
@@ -65,6 +68,6 @@ export default function TabsLayout() {
 }
 
 const tabStyles = StyleSheet.create({
-  iconWrap: { paddingHorizontal: 14, paddingVertical: 3, borderRadius: 999 },
+  iconWrap: { width: 52, height: 28, borderRadius: 999, alignItems: 'center', justifyContent: 'center' },
   iconWrapActive: { backgroundColor: colors.sage },
 });

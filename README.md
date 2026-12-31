@@ -8,6 +8,35 @@ Aplikasi mobile berbahasa Indonesia untuk mengubah target belajar menjadi kebias
 
 [Product Requirements Document](docs/PRD.md)
 
+## 📥 Download APK
+
+Pasang **Langkah Kecil v1.0.3** langsung di perangkat Android Anda (Android 7.0 / API 24 atau lebih baru):
+
+<p>
+  <a href="https://github.com/AMIRUDIN5592/langkah-kecil/releases/download/v1.0.3/langkah-kecil-v1.0.3-release.apk">
+    <img src="https://img.shields.io/badge/Download%20APK-v1.0.3%20(93%20MB)-215242?style=for-the-badge&logo=android&logoColor=D9EDA8" alt="Download Langkah Kecil v1.0.3 APK" height="40" />
+  </a>
+</p>
+
+- **Unduhan langsung (.apk):** [langkah-kecil-v1.0.3-release.apk](https://github.com/AMIRUDIN5592/langkah-kecil/releases/download/v1.0.3/langkah-kecil-v1.0.3-release.apk)
+- **Semua versi rilis:** [GitHub Releases](https://github.com/AMIRUDIN5592/langkah-kecil/releases/latest)
+
+**Cara instalasi:**
+1. Unduh berkas `.apk` dari tautan di atas.
+2. Buka berkas hasil unduhan di perangkat Android (aktifkan izin *Install unknown apps* bila diminta).
+3. Ketuk **Install**, lalu buka **Langkah Kecil**.
+
+## 📱 Tampilan Aplikasi
+
+<table align="center">
+  <tr>
+    <td align="center"><img src="docs/screenshots/01-hari-ini.png" width="200" alt="Layar Hari Ini" /><br /><sub><strong>Hari Ini</strong></sub></td>
+    <td align="center"><img src="docs/screenshots/02-pustaka.png" width="200" alt="Layar Pustaka" /><br /><sub><strong>Pustaka</strong></sub></td>
+    <td align="center"><img src="docs/screenshots/03-pembaca.png" width="200" alt="Layar Pembaca" /><br /><sub><strong>Pembaca</strong></sub></td>
+    <td align="center"><img src="docs/screenshots/04-mode-baca.png" width="200" alt="Mode Baca & Zoom" /><br /><sub><strong>Mode Baca &amp; Zoom</strong></sub></td>
+  </tr>
+</table>
+
 ## Menjalankan aplikasi
 
 Gunakan Node.js 24 LTS atau lebih baru dan Expo Go yang sesuai dengan Expo SDK 58. Untuk pengujian native, siapkan Simulator iOS atau Emulator Android.
