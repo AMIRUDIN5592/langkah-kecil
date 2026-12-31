@@ -63,14 +63,37 @@ export default function Library() {
       const file = new File(entry.uri);
       const size = entry.size ?? file.size;
       if (size > maxBytes) throw new Error('Pilih PDF atau DOCX hingga 15 MiB.');
-      const extension = entry.name.match(/\.(pdf|docx)$/i)?.[1].toLowerCase();
+      const mime = (entry.mimeType ?? '').toLowerCase();
+      let extension = entry.name.match(/\.(pdf|docx)$/i)?.[1].toLowerCase();
+      if (!extension) {
+        if (mime.includes('pdf')) extension = 'pdf';
+        else if (mime.includes('wordprocessingml')) extension = 'docx';
+      }
       const title = entry.name.replace(/\.(pdf|docx)$/i, '').trim().slice(0, 120) || 'Materi belajar';
+      let cachedBytes: Uint8Array | null = null;
+      if (!extension) {
+        cachedBytes = await file.bytes();
+        const headerLimit = Math.min(cachedBytes.length - 5, 1024);
+        for (let index = 0; index <= headerLimit; index += 1) {
+          if (cachedBytes[index] === 0x25 && cachedBytes[index + 1] === 0x50 &&
+              cachedBytes[index + 2] === 0x44 && cachedBytes[index + 3] === 0x46 &&
+              cachedBytes[index + 4] === 0x2d) {
+            extension = 'pdf';
+            break;
+          }
+        }
+        if (!extension && cachedBytes.length >= 4 &&
+            cachedBytes[0] === 0x50 && cachedBytes[1] === 0x4b &&
+            cachedBytes[2] === 0x03 && cachedBytes[3] === 0x04) {
+          extension = 'docx';
+        }
+      }
       if (extension === 'pdf') {
         setMessage('Mengekstrak teks PDF…');
         setPdf({ title, encoded: await file.base64() });
       } else if (extension === 'docx') {
         setMessage('Mengekstrak teks DOCX…');
-        const pages = extractWord(await file.bytes());
+        const pages = extractWord(cachedBytes ?? await file.bytes());
         await add(title, 'DOCX', pages);
       } else {
         throw new Error('Pilih berkas PDF atau DOCX.');
