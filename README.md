@@ -1,5 +1,9 @@
 # Langkah Kecil
 
+[![Download APK](https://img.shields.io/github/v/release/AMIRUDIN5592/langkah-kecil?style=for-the-badge&color=215242&label=Download%20APK)](https://github.com/AMIRUDIN5592/langkah-kecil/releases/latest)
+[![Traktir Kopi via Saweria](https://img.shields.io/badge/Traktir%20Kopi-Saweria-FAAD14?style=for-the-badge&logo=buymeacoffee&logoColor=17372B)](https://saweria.co/amirudin5592)
+[![MIT License](https://img.shields.io/github/license/AMIRUDIN5592/langkah-kecil?style=for-the-badge&color=17372B)](LICENSE)
+
 Aplikasi mobile berbahasa Indonesia untuk mengubah target belajar menjadi kebiasaan kecil. Impor materi lokal, geser halaman untuk membaca, lanjutkan dari posisi terakhir, lalu gunakan DeepSeek untuk membantu belajar.
 
 [Product Requirements Document](docs/PRD.md)
@@ -43,5 +47,29 @@ npm run typecheck
 npm run lint
 npx expo export --platform ios --platform android
 ```
+
+## ☕ Dukung Pengembangan
+
+**Langkah Kecil** dikembangkan secara **open-source, gratis, tanpa iklan**, dan mengutamakan privasi lokal di perangkat Anda. Jika aplikasi ini membantu kebiasaan belajar dan membaca Anda, setiap dukungan — sekecil satu cangkir kopi — sangat berarti untuk menjaga pengembangan tetap konsisten.
+
+Dukungan Anda membantu:
+
+- 🚀 Mengembangkan fitur mode baca dan alat belajar baru yang lebih nyaman
+- 🛠️ Meningkatkan kompatibilitas pembaca dokumen PDF & DOCX di berbagai perangkat
+- 📦 Menyediakan rilis APK siap pakai secara berkala
+
+<p align="center">
+  <a href="https://saweria.co/amirudin5592">
+    <img src="https://img.shields.io/badge/Traktir%20Kopi%20di-Saweria-FAAD14?style=for-the-badge&logo=buymeacoffee&logoColor=17372B" alt="Traktir Kopi di Saweria" height="40" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://saweria.co/amirudin5592"><strong>https://saweria.co/amirudin5592</strong></a>
+</p>
+
+> Belum bisa berdonasi? Anda tetap bisa mendukung dengan memberikan **Star ⭐** pada repositori ini, melaporkan bug, atau membagikan saran fitur melalui Issues. Terima kasih telah menjadi bagian dari **Langkah Kecil**!
+
+---
 
 Ilustrasi tanaman pada kartu merupakan aset editorial yang dibuat untuk proyek ini. Ekstraksi PDF menggunakan PDF.js, yang dibundel secara lokal saat instalasi. Lisensi dependensi tetap tersedia di paket masing-masing.
